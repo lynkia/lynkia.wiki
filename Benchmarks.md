@@ -1,6 +1,4 @@
-# Benchmarks
-
-## Task model
+# Task model
 
 Configuration:
 
@@ -19,7 +17,7 @@ Configuration:
 
 - Number of tasks: 100
 
-## One node
+# One node
 
 | Delay | Average | Standard deviation | Minimum | Maximum |
 |-------|---------|--------------------|---------|---------|
@@ -28,7 +26,7 @@ Configuration:
 |  50ms | 8772.15 |             112.14 |    8584 |    9042 |
 | 100ms | 13465.9 |              86.78 |   13300 |   13590 |
 
-## Pull strategy
+# Pull strategy
 
 Configuration:
 
@@ -44,7 +42,7 @@ Results:
 |  50ms |  7623.9 |             432.51 |    6708 |    8223 |
 | 100ms |  8203.9 |             657.49 |    7202 |    9936 |
 
-## Push strategy
+# Push strategy
 
 Configuration:
 

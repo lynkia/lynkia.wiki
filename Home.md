@@ -1,14 +1,12 @@
-# Lynkia
+# TOC
 
-## TOC
-
-### Documentation
+## Documentation
 * [[Getting started]]
-* [[Doc]]
+* [[Documentation]]
 * [[Examples]]
 * [[Benchmarks]]
 
-### Other
+## Other
 * [[Dependencies]]
 * [[Contribute]]
 * [[FAQ]]

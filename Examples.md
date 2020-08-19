@@ -1,8 +1,6 @@
-# Examples
+# MapReduce
 
-## MapReduce
-
-### Word counting
+## Word counting
 
 ```erlang
 Adapters = [

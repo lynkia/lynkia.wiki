@@ -1,8 +1,6 @@
-# Documentation
+# Use Lynkia
 
-## Use Lynkia
-
-### MapReduce
+## MapReduce
 
 ```erlang
 Adapters = [
@@ -23,14 +21,14 @@ end,
 
 lynkia:mapreduce(Adapters, Reduce, fun(Result) ->
     case Result of {ok, Pairs} ->
-        ?PRINT("Pairs=~p~n", [Pairs])
+        io:format("Pairs=~p~n", [Pairs])
     end
 end).
 ```
 
-### Task model
+## Task model
 
-#### Asynchronous call
+### Asynchronous call
 
 ```erlang
 lynkia:spawn(fun() ->
@@ -41,7 +39,7 @@ end, [], fun(Result) ->
 end)
 ```
 
-#### Synchronous call
+### Synchronous call
 
 ```erlang
 Result = lynkia:spawn(fun() ->
@@ -51,17 +49,17 @@ end, []),
 io:format("Result ~p~n", [Result]) % Print "Result 42"
 ```
 
-## Configure Lynkia
+# Configure Lynkia
 
 Lynkia uses a lot of constants. These constants are defined in the configuration file.
 
-### Broadcast
+## Broadcast
 
 - `fanout`
 - `broadcast_ets_gc_interval`
 - `broadcast_ets_ttl`
 
-### MapReduce
+## MapReduce
 
 - `mapreduce_broadcast_interval`
 - `mapreduce_gc_interval`
@@ -73,7 +71,7 @@ Lynkia uses a lot of constants. These constants are defined in the configuration
 - `mapreduce_observer_max_timeout`
 - `mapreduce_leader_heartbeat_delay`
 
-### Task model
+## Task model
 
 - `task_distribution_strategy`
 - `pull_stealing_threshold`
@@ -84,16 +82,16 @@ Lynkia uses a lot of constants. These constants are defined in the configuration
 - `task_max_computation_time`
 - `task_max_memory_usage`
 
-## Extend Lynkia
+# Extend Lynkia
 
 Lynkia decouples the logic of the forwarding strategy from the core of the task model. By changing the configuration file, you can easly change the forwarding strategy.
 
 - `lynkia_push_strategy`
 - `lynkia_pull_strategy`
 
-### Create a new forwarding strategy
+## Create a new forwarding strategy
 
-#### Events
+### Events
 
 ```erlang
 -record(lynkia_spawn_add_event, {
@@ -116,7 +114,7 @@ Lynkia decouples the logic of the forwarding strategy from the core of the task 
 }).
 ```
 
-### Create a new adapter
+## Create a new adapter
 
 To create a new adapter, you will have to create a new module that expose the `on/1` function. This function will be called whenever a task has been started, completed, forwarded or discarded.
 
