@@ -32,3 +32,5 @@ lynkia:mapreduce(Adapters, Reduce, fun(Result) ->
     end
 end).
 ```
+
+Note: Here, you will have to define the variable `Path` which corresponds to the path of the input file.
